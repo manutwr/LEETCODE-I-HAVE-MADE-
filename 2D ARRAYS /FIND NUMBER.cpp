@@ -1,5 +1,5 @@
 
-class Solution {
+class Solution {  
 private:
     // Helper function to perform binary search in a specific row
     bool searchInRow(const vector<vector<int>>& mat, int target, int row) { // ye hai for colling fnction of binary search of an array jb matrix ka ek part solve krna rhegaa
